@@ -1,1 +1,3 @@
-# MMA3001_workshop_pracs
+# My Project Repository
+
+This is my private repository for my Colab project.
